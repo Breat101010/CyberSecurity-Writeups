@@ -51,6 +51,6 @@ If you are looking to escape the "theory trap" and actually start building, you 
 
 <div align="center">
   <br>
-  <b>Connect on the comms network:</b><br>
+  <b>Lets Connect:</b><br>
   <a href="https://linkedin.com/in/lee-roy-chimuka/">LinkedIn</a> | <a href="YOUR_PORTFOLIO_LINK">Website</a> | <a href="https://medium.com/@breatleeroy">Medium</a>
 </div>
