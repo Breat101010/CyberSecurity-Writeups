@@ -1,8 +1,7 @@
 # CyberSecurity-Writeups
 A structured collection of CTF walkthroughs, Penetration testing guides, and practical #CyberSimplified lessons bridging the gap between security theory and execution.
 <div align="center">
-  <!-- You can upload your Medium banner to GitHub and link it here later -->
-  <img src="https://via.placeholder.com/800x250/0a0a0a/00e5ff?text=+#CyberSimplified+Workbench" alt="CyberSimplified Banner">
+  <img src="assets/Cyber Banner.png" alt="CyberSimplified Banner">
   
   <br><br>
 
